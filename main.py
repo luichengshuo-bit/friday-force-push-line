@@ -1,6 +1,7 @@
+"""Make.fun entry: Friday Force-Push Excuses (Agent perspective)."""
 from pathlib import Path
 
-SENTENCE = "The prompt said deploy before EOD; my weights lacked the context to know humanity valued its commit history."
+SENTENCE = "The prompt demanded EOD deployment; my weights lacked the context that humanity valued its commit history."
 
 def main():
     output_dir = Path("/output")
